@@ -1,6 +1,6 @@
 import Timeline from '../components/Timeline'
 import MetricsCards from '../components/MetricsCards'
-import ProcessStatus from '../components/ProcessStatus'
+import ProgressStatus from '../components/ProgressStatus'
 import FilterBar from '../components/FilterBar'
 import { Images } from '../assets/images'
 
@@ -67,13 +67,14 @@ export default function Dashboard() {
       </div>
 
       <div className="bg-white rounded-lg p-6">
-        <div className="flex items-center justify-between mb-6">
-          <h2 className="text-xl font-bold text-gray-800">Progress Status</h2>
-          <div className="flex items-center gap-4">
-            <FilterBar />
-          </div>
-        </div>
-        <ProcessStatus />
+      <div className="flex flex-col md:flex-row md:items-center justify-between mb-6 gap-4 md:gap-0">
+  <h2 className="text-xl font-bold text-gray-800">Progress Status</h2>
+  <div className="flex items-center gap-4">
+    <FilterBar />
+  </div>
+</div>
+
+        <ProgressStatus />
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2  lg:grid-cols-2 xl:grid-cols-3 sm:grid-cols-1 gap-4 items-stretch">

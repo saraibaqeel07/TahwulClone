@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
 
-export default function ProcessStatus() {
+export default function ProgressStatus() {
   const navigate = useNavigate();
   const data = [
     {
