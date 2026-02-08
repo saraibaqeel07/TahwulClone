@@ -1,6 +1,6 @@
 import Timeline from '../components/Timeline'
 import MetricsCards from '../components/MetricsCards'
-import ProgressStatus from '../components/ProgressStatus'
+
 import FilterBar from '../components/FilterBar'
 import { Images } from '../assets/images'
 
@@ -14,6 +14,7 @@ import {
   CartesianGrid,
 } from 'recharts';
 import { Colors } from '../assets/Colors'
+import ProgressStatus from '../components/ProcessStatus';
 
 export default function Dashboard() {
   const performanceData = [
@@ -67,12 +68,12 @@ export default function Dashboard() {
       </div>
 
       <div className="bg-white rounded-lg p-6">
-      <div className="flex flex-col md:flex-row md:items-center justify-between mb-6 gap-4 md:gap-0">
-  <h2 className="text-xl font-bold text-gray-800">Progress Status</h2>
-  <div className="flex items-center gap-4">
-    <FilterBar />
-  </div>
-</div>
+        <div className="flex flex-col md:flex-row md:items-center justify-between mb-6 gap-4 md:gap-0">
+          <h2 className="text-xl font-bold text-gray-800">Progress Status</h2>
+          <div className="flex items-center gap-4">
+            <FilterBar />
+          </div>
+        </div>
 
         <ProgressStatus />
       </div>
